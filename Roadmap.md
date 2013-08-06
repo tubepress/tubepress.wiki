@@ -1,4 +1,4 @@
-### Version 3.1.3 (Not Yet Released)
+### Version 3.1.2 (Not Yet Released)
 * New Features
   * Added Greek, and Hindi translations
 * Bug Fixes
