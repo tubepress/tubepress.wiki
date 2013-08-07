@@ -1,4 +1,4 @@
-# TubePress Development Wiki
+### TubePress Development Wiki
 
 #### Developer Instructions
 * [Add-Ons](wiki/Add-On-Development-Instructions)
