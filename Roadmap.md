@@ -4,4 +4,4 @@
 * Bug Fixes
   * Fixed missing classes that could cause a fatal error when using boot cache
 * Changed
-  * Updated Hebrew, Polish, Swedish, and Finnish translations
+  * Updated Arabic, Hebrew, Polish, Swedish, and Finnish translations
