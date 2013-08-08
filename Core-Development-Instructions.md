@@ -3,7 +3,7 @@ This page will guide you through the process of setting up a simple development 
 **Prerequisites**:
 * Familiarity with Git
 * A GitHub account
-* PHP installed
+* PHP CLI 5.2+ installed
 * [Composer](http://getcomposer.org/) installed
 * (Recommended) [`msgfmt`](http://linux.die.net/man/1/msgfmt) installed
 
