@@ -1,6 +1,6 @@
 ### Version 3.1.2 (Not Yet Released)
 * New Features
-  * Added Chinese, Greek, and Hindi translations
+  * Added Chinese, Greek, Hindi, and Japanese translations
 * Bug Fixes
   * Fixed missing classes that could cause a fatal error when using boot cache
 * Changed
