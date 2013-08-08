@@ -1,4 +1,6 @@
-### TubePress Development Wiki
+Welcome to the **TubePress Development Wiki**.
+
+This area is intended for folks that are interested in developing TubePress: either on the core itself, or by adding new functionality via TubePress Add-Ons.
 
 #### Developer Instructions
 * [Add-Ons](wiki/Add-On-Development-Instructions)
