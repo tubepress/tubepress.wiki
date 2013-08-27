@@ -6,4 +6,4 @@
   * Fixed missing classes that could cause a fatal error when using boot cache
 * Changed
   * Vimeo API OAuth requests now use the `Authentication` HTTP header instead of `GET` parameters
-  * Updated Arabic, German, Hebrew, Italian, Polish, Portuguese, Spanish, Swedish, and Finnish translations
+  * Updated Arabic, Finnish, French, German, Hebrew, Italian, Polish, Portuguese, Russian, Spanish, and Swedish translations
