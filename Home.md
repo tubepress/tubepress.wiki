@@ -8,6 +8,9 @@ This area is intended for folks that are interested in developing TubePress: eit
 * [Add-Ons](wiki/Add-On-Development-Instructions)
 * [Core](wiki/Core-Development-Instructions)
 
+#### Reference
+* [Events](wiki/Event-Reference)
+
 #### Versioning
 * [Roadmap](wiki/Roadmap)
 * [Version History](wiki/Version-History)
