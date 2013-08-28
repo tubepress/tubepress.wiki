@@ -7,3 +7,4 @@
 * Changed
   * Vimeo API OAuth requests now use the `Authentication` HTTP header instead of `GET` parameters
   * Updated Arabic, Finnish, French, German, Hebrew, Italian, Polish, Portuguese, Russian, Spanish, and Swedish translations
+  * tubepress.org is now tubepress.com
