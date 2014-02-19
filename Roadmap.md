@@ -1,6 +1,6 @@
 ### Version 3.2.0 (Not Yet Released)
 * New Features
-  * Major performance boost. Most installations should see a 10x reduction in the time it takes TubePress to initialize itself (server-side).
+  * Major performance boost. Most installations will see 10x faster execution times.
 * Bug Fixes
   * Fixed bug that prevented disable of [`autoNext`](http://docs.tubepress.com/page/reference/options/core.html#autonext)
   * Fixed broken activation hook in WordPress which prevented [TubePress Content Directory](http://docs.tubepress.com/page/manual/wordpress/addons-and-themes.html#tubepress-content-directory) from being created.
@@ -10,4 +10,9 @@
   * Removed deprecated classes with the `org_tubepress` prefix.
   * Boot cache `.json` file has been replaced with a `settings.php` file.
   * Boot cache is now enabled by default.
+  * API cache is now enabled by default.
   * Removed add-on boot capability as it killed performance.
+  * Version bump [Bootstrap](http://getbootstrap.com/) from 3.0.2 to 3.1.1
+  * Version bump [bootstrap-multiselect](https://github.com/davidstutz/bootstrap-multiselect) from 0.9.1 to 0.9.2
+  * Version bump [Spectrum](http://bgrins.github.io/spectrum/) from 1.1.2 to 1.3.1
+  * Version bump [Respond.js](https://github.com/scottjehl/Respond) from 1.3.0 to 1.4.2
