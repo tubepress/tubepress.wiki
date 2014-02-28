@@ -1,6 +1,10 @@
-### Version 3.2.0 (Not Yet Released)
+### Version 4.0.0 (Not Yet Released)
 * New Features
-  * Major performance boost. Most installations will see 10x faster execution times.
+  * Major performance boost. Most installations will see 10x - 20x faster execution times.
+  * Improved theming capabilities
+    * Can now include custom CSS and/or JS.
+    * Ability to specify theme parent. Trivializes customizing an existing theme.
+  * Will now work in multi-domain environments. (e.g. [WPML](http://wpml.org/))
 * Bug Fixes
   * Fixed bug that prevented disable of [`autoNext`](http://docs.tubepress.com/page/reference/options/core.html#autonext)
   * Fixed broken activation hook in WordPress which prevented [TubePress Content Directory](http://docs.tubepress.com/page/manual/wordpress/addons-and-themes.html#tubepress-content-directory) from being created.
