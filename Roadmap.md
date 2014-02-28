@@ -1,6 +1,6 @@
 ### Version 4.0.0 (Not Yet Released)
 * New Features
-  * Major performance boost. Most installations will see 10x - 20x faster execution times.
+  * Major performance boost. Most installations will see **10x - 20x faster** execution times.
   * Improved theming capabilities
     * Can now include custom CSS and/or JS.
     * Ability to specify theme parent. Trivializes customizing an existing theme.
