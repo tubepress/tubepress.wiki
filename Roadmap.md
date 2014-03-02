@@ -4,6 +4,7 @@
   * Improved theming capabilities
     * Can now include custom CSS and/or JS.
     * Ability to specify theme parent. Trivializes customizing an existing theme.
+    * Pagination can now be customized via themes.
   * Will now work in multi-domain environments. (e.g. [WPML](http://wpml.org/))
 * Bug Fixes
   * Fixed bug that prevented disable of [`autoNext`](http://docs.tubepress.com/page/reference/options/core.html#autonext)
