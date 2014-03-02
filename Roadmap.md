@@ -17,6 +17,7 @@
   * Boot cache is now enabled by default.
   * API cache is now enabled by default.
   * Removed add-on boot capability as it killed performance.
+  * Capping `mode="tag"` to 500 results, in accordance with YouTube's restriction.
   * Version bump [Bootstrap](http://getbootstrap.com/) from 3.0.2 to 3.1.1
   * Version bump [bootstrap-multiselect](https://github.com/davidstutz/bootstrap-multiselect) from 0.9.1 to 0.9.2
   * Version bump [Spectrum](http://bgrins.github.io/spectrum/) from 1.1.2 to 1.3.1
