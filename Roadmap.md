@@ -1,4 +1,4 @@
-### Version 4.0.0 (Not Yet Released)
+### Version 3.2.0 (Not Yet Released)
 * New Features
   * Major performance boost. Most installations will see **10x - 20x faster** execution times.
   * Improved theming capabilities
