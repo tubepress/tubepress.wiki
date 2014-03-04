@@ -5,7 +5,7 @@
     * Can now include custom CSS and/or JS.
     * Ability to specify theme parent. Trivializes customizing an existing theme.
     * Pagination can now be customized via themes (fixes [#147](../issues/147)).
-  * Will now work in multi-domain environments (e.g. [WPML](http://wpml.org/)).
+  * Will now work in multi-domain environments (e.g. [WPML](http://wpml.org/)) (fixes [#439](../issues/439)).
 * Bug Fixes
   * Fixed bug that prevented disable of [`autoNext`](http://docs.tubepress.com/page/reference/options/core.html#autonext)
   * Fixed broken activation hook in WordPress which prevented [TubePress Content Directory](http://docs.tubepress.com/page/manual/wordpress/addons-and-themes.html#tubepress-content-directory) from being created.
