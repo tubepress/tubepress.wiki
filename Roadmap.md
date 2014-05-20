@@ -29,3 +29,4 @@
   * Version bump [`iconic`](https://github.com/ehough/iconic`) from 2.4.1 to 2.4.3
   * Version bump [`pulsar`](https://github.com/ehough/pulsar`) from 2.4.1 to 2.4.3
   * Version bump [`tickertape`](https://github.com/ehough/tickertape`) from 2.4.1 to 2.4.3
+  * Updated French translation by [Aurélien Denis](http://wpchannel.com/author/aurelien-denis/)
