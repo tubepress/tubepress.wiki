@@ -18,6 +18,7 @@
   * Boot cache `.json` file has been replaced with a `settings.php` file.
   * Boot cache is now enabled by default.
   * API cache is now enabled by default.
+  * Removed support for jQuery 1.6
   * Removed add-on boot capability as it killed performance.
   * Debug mode now highlights (in red) warnings and errors.
   * Capping `mode="tag"` to 500 results, in accordance with YouTube's restriction.
