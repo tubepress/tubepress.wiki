@@ -19,7 +19,7 @@
   * Debug mode now highlights (in red) warnings and errors.
   * Capping `mode="tag"` to 500 results, in accordance with YouTube's restriction.
   * Version bump [Bootstrap](http://getbootstrap.com/) from 3.0.2 to 3.1.1
-  * Version bump [bootstrap-multiselect](https://github.com/davidstutz/bootstrap-multiselect) from 0.9.1 to 0.9.2
+  * Version bump [bootstrap-multiselect](https://github.com/davidstutz/bootstrap-multiselect) from 0.9.1 to 0.9.4
   * Version bump [Spectrum](http://bgrins.github.io/spectrum/) from 1.1.2 to 1.3.1
   * Version bump [Respond.js](https://github.com/scottjehl/Respond) from 1.3.0 to 1.4.2
   * Version bump [`filesystem`](https://github.com/ehough/filesystem`) from 2.4.1 to 2.4.3
