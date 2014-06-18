@@ -1,13 +1,3 @@
-### Version 3.1.6 (Not Yet Released)
-* Bug Fixes
-  * Fixed bug that prevented fullscreen playback in Chrome
-  * Fixed bug that prevented disable of [`autoNext`](http://docs.tubepress.com/page/reference/options/core.html#autonext)
-  * Fixed broken activation hook in WordPress which prevented [TubePress Content Directory](http://docs.tubepress.com/page/manual/wordpress/addons-and-themes.html#tubepress-content-directory) from being created.
-  * Fixed broken translation functionality for some languages
-* Changed
-  * Updated French translation by [Aurélien Denis](http://wpchannel.com/author/aurelien-denis/)
-  * Updated Spanish translation by [Andrew Kurtis](http://www.webhostinghub.com/)
-
 ### Version 4.0.0 (Not Yet Released)
 * New Features
   * Major performance boost. Most installations will see **10x - 20x faster** execution times.
