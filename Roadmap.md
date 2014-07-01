@@ -26,4 +26,5 @@
   * Version bump [`iconic`](https://github.com/ehough/iconic`) from 2.4.1 to 2.4.3
   * Version bump [`pulsar`](https://github.com/ehough/pulsar`) from 2.4.1 to 2.4.3
   * Version bump [`tickertape`](https://github.com/ehough/tickertape`) from 2.4.1 to 2.4.3
+  * Version bump [jqModal](http://jquery.iceburg.net/jqModal) from r15 to 1.0.2
   * Switched internal HTTP client from [`shortstop`](https://github.com/ehough/shortstop) to [`puzzle`](https://github.com/puzzlehttp/puzzle)
