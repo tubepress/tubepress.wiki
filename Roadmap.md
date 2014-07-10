@@ -10,6 +10,7 @@
 * Bug Fixes
   * Will now work in multi-domain environments (e.g. [WPML](http://wpml.org/)) (fixes [#439](../issues/439)).
   * Modal players now expand correctly to accomodate EmbedPlus (fixes [#545](../issues/5454)).
+  * Fixed broken loop capability for YouTube embeds
 * Changed
   * Updated to point to [new documentation site](http://docs.tubepress.com/).
   * Sensitive information is now redacted from debug output
