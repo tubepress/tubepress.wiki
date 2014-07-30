@@ -2,11 +2,13 @@
 * New Features
   * Major performance boost. Most installations will see at least **10x - 20x faster** execution times.
   * Improved theming capabilities
-    * Can now include custom CSS and/or JS.
+    * Full [Twig](http://twig.sensiolabs.org/) capability for simpler, more powerful templates.
+    * Can now include custom CSS stylesheets or JavaScript scripts.
     * Ability to specify theme parent. Trivializes customizing an existing theme.
     * Pagination can now be customized via themes (fixes [#147](../issues/147)).
     * Options GUI displays screenshots, author information, licensing, and more.
     * Player locations can now be fully themed (e.g. can add video description to modal players)
+    * Themes now support inline CSS.
 * Bug Fixes
   * Will now work in multi-domain environments (e.g. [WPML](http://wpml.org/)) (fixes [#439](../issues/439)).
   * Modal players now expand correctly to accomodate EmbedPlus (fixes [#545](../issues/5454)).
