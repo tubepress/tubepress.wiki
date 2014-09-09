@@ -30,9 +30,9 @@
   * Version bump [bootstrap-multiselect](https://github.com/davidstutz/bootstrap-multiselect) from 0.9.1 to 0.9.4
   * Version bump [Spectrum](http://bgrins.github.io/spectrum/) from 1.1.2 to 1.3.4
   * Version bump [Respond.js](https://github.com/scottjehl/Respond) from 1.3.0 to 1.4.2
-  * Version bump [`filesystem`](https://github.com/ehough/filesystem`) from 2.4.1 to 2.4.3
-  * Version bump [`iconic`](https://github.com/ehough/iconic`) from 2.4.1 to 2.4.3
-  * Version bump [`pulsar`](https://github.com/ehough/pulsar`) from 2.4.1 to 2.4.3
-  * Version bump [`tickertape`](https://github.com/ehough/tickertape`) from 2.4.1 to 2.4.3
+  * Version bump [`filesystem`](https://github.com/ehough/filesystem`) from 2.4.1 to 2.5.3
+  * Version bump [`iconic`](https://github.com/ehough/iconic`) from 2.4.1 to 2.5.0
+  * Version bump [`pulsar`](https://github.com/ehough/pulsar`) from 2.4.1 to 2.5.0
+  * Version bump [`tickertape`](https://github.com/ehough/tickertape`) from 2.4.1 to 2.5.0
   * Version bump [jqModal](http://jquery.iceburg.net/jqModal) from r15 to 1.0.2
   * Switched internal HTTP client from [`shortstop`](https://github.com/ehough/shortstop) to [`puzzle`](https://github.com/puzzlehttp/puzzle)
