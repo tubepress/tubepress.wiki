@@ -1,4 +1,4 @@
-### Version 4.0.0 (Not Yet Released)
+### Version 4.0.0 (RC1 Released on Sept 9, 2014)
 * New Features
   * Major performance boost. Most installations will see at least **10x - 20x faster** execution times.
   * Improved theming capabilities
@@ -9,6 +9,7 @@
     * Options GUI displays screenshots, author information, licensing, and more.
     * Player locations can now be fully themed (e.g. can add video description to modal players)
     * Themes now support inline CSS.
+    * Admin GUI can now be themed
 * Bug Fixes
   * Will now work in multi-domain environments (e.g. [WPML](http://wpml.org/)) (fixes [#439](../issues/439)).
   * Modal players now expand correctly to accomodate EmbedPlus (fixes [#545](../issues/5454)).
