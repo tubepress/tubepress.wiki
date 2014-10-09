@@ -19,6 +19,7 @@
   * Updated to point to [new documentation site](http://docs.tubepress.com/).
   * Sensitive information is now redacted from debug output
   * Removed deprecated classes with the `org_tubepress` prefix.
+  * Vimeo iframes are now always loaded via HTTPS
   * Boot cache `.json` file has been replaced with a `settings.php` file.
   * Boot cache is now enabled by default.
   * API cache is now enabled by default.
