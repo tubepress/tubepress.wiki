@@ -1,9 +1,10 @@
-# 4.0.3 (Not Yet Released)
+# 4.0.3 (Released January 5, 2015)
 * Bug Fixes
-  * Now complies with WordPress shortcode API. Fixes #600.
+  * Now complies with WordPress shortcode API. Fixes [#600](https://github.com/tubepress/tubepress/issues/600).
   * Fixed bug that could cause option validation to reject valid `true` or `false` values
+  * Fixed broken shortcode parsing when used in non-English installations of WordPress 4.0.1+
 
-# 4.0.2 (Not Yet Released)
+# 4.0.2 (Released December 16, 2014)
 * New Features
   * Standalone PHP can now utilize `tubepress-content/config/database.json` to define "persisted" options. Crucial when using custom themes in standalone PHP environments.
   * Duplicate videos are now filtered from galleries
