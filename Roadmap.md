@@ -1,3 +1,8 @@
+# 4.0.3 (Not Yet Released)
+* Bug Fixes
+  * Now complies with WordPress shortcode API. Fixes #600.
+  * Fixed bug that could cause option validation to reject valid `true` or `false` values
+
 # 4.0.2 (Not Yet Released)
 * New Features
   * Standalone PHP can now utilize `tubepress-content/config/database.json` to define "persisted" options. Crucial when using custom themes in standalone PHP environments.
