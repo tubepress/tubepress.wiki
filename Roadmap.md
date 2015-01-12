@@ -3,9 +3,11 @@
   * Video embeds are now fully responsive and adapt their size to the viewer's screen. TubePress Pro only.
 * Bug Fixes
   * Fixed fatal error in WordPress when user supplies a TubePress shortcode without any attributes
+
 # 4.0.4 (Released January 6, 2015)
 * Bug Fixes
   * Fixed possible fatal error during auto-upgrade in WordPress installations
+
 # 4.0.3 (Released January 5, 2015)
 * Bug Fixes
   * Now complies with WordPress shortcode API. Fixes [#600](https://github.com/tubepress/tubepress/issues/600).
