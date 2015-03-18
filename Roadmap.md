@@ -7,5 +7,6 @@
 * Bug Fixes
  * Fixed issue that caused TubePress Pro to incorrectly identify itself as Pro
 * Changed
- * Removed 5px padding in Fancybox player
+ * Removed 5px padding in FancyBox player
+ * Removed scrollbars in FancyBox player
  * Removed explicit width setting for `.tubepress-thumb` in default theme. Allows for prevention of FOUC.
