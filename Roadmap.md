@@ -1,6 +1,8 @@
 # 4.0.10 (Not Yet Released)
 
 * New Features
+ * Works with YouTube API v3
+  * Removed `duration`, `position`, `reversedPosition`, and `commentCount` sort orders
 * Bugs Fixed
 * Changed
  * Upgrade [Bootstrap](http://getbootstrap.com) to v3.3.4
