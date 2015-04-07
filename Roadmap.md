@@ -8,6 +8,7 @@
  * Removed `duration`, `position`, `reversedPosition`, and `commentCount` sort orders since they are no longer available from YouTube.
  * Removed `rating` and `ratings` options since they are no longer available from YouTube.
  * Deprecated `most_popular` gallery source.
+ * `developerKey` option is replaced by `googleApiKey` option.
  * Upgrade [Bootstrap](http://getbootstrap.com) to v3.3.4
  * Upgrade [`bootstrap-multiselect`](https://github.com/davidstutz/bootstrap-multiselect) to v0.9.12
  * Upgrade [Spectrum](https://bgrins.github.io/spectrum/) to v1.6.0
