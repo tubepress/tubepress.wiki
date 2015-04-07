@@ -2,7 +2,7 @@
 
 * New Features
  * Works with YouTube API v3
-  * Added `showCountLikes`, `showCountDislikes`, `showCountFavorites`, `showCountComments` options to show the number of likes, dislikes, times favorited, and comments for videos.
+   * Added `showCountLikes`, `showCountDislikes`, `showCountFavorites`, `showCountComments` options to show the number of likes, dislikes, times favorited, and comments for videos.
 * Bugs Fixed
 * Changed
  * Removed `duration`, `position`, `reversedPosition`, and `commentCount` sort orders since they are no longer available from YouTube.
