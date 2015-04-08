@@ -2,7 +2,7 @@
 
 * New Features
  * Works with YouTube API v3
-   * Added `showCountLikes`, `showCountDislikes`, `showCountFavorites`, `showCountComments` options to show the number of likes, dislikes, times favorited, and comments for videos.
+   * Added `likes`, `showCountDislikes`, `showCountFavorites`, `showCountComments` options to show the number of likes, dislikes, times favorited, and comments for videos.
     * New gallery source: a comma-separated list of YouTube video IDs
     * Video descriptions now display line breaks correction
 * Bugs Fixed
