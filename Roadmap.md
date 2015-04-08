@@ -6,6 +6,7 @@
     * New gallery source: a comma-separated list of YouTube video IDs
     * Video descriptions now display line breaks correction
 * Bugs Fixed
+ * Fixed issue that could cause thumbnails to incorrectly be loaded over HTTP instead of HTTPS
 * Changed
  * Changes due to YouTube API v3
    * Removed `duration`, `position`, `reversedPosition`, and `commentCount` sort orders since they are no longer available from YouTube.
