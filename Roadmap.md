@@ -1,1 +1,8 @@
 # 4.1.5 (Not Yet Released)
+
+* Bug Fixes
+  * Theme GUI now properly displays preview images
+  * Fixed possible fatal error when parsing YouTube API
+  * Fixed possible JavaScript error in WordPress environments
+* Changed
+  * Removed YouTube rating and ratings from legacy theme templates
