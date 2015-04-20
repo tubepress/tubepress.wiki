@@ -6,3 +6,4 @@
   * Fixed possible JavaScript error in WordPress environments
 * Changed
   * Removed YouTube rating and ratings from legacy theme templates
+  * Default API cache lifetime changed from 1 to 6 hours
