@@ -3,6 +3,7 @@
   * Multiple instances of the WordPress widget are now available
 * Changed
   * Added detailed logging of event dispatcher
+  * Removed default Google API Key
 
 # 4.2.0
 
