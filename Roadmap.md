@@ -1,6 +1,7 @@
 # 4.1.9 (Not yet released)
 * Bug Fixes
   * Fixed possible fatal error during activation in WordPress
+  * Fixed Ajax pagination bug in multi-source galleries
   * Fixed display of line breaks in youtube.com-clone theme
   * Fixed sequential playback in legacy themes
 * Changed
