@@ -3,6 +3,8 @@
   * Fixed possible fatal error during activation in WordPress
   * Fixed display of line breaks in youtube.com-clone theme
   * Fixed sequential playback in legacy themes
+* Changes
+  * Remove `rating` and `ratings` metadata keys from legacy theme templates
 
 # 4.1.10 (Not yet released)
 * New Features
