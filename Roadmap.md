@@ -9,9 +9,11 @@
   * Fixed cache miss of a gallery's first page when navigated to via Ajax pagination
   * Fixed ability for `detached` player location to utilize embedded scroll options
   * Prepending a video that is not already within the current page now maintains the requested `resultsPerPage` value.
+  * Fixed issue that caused incorrect template selection when multiple themes used on a single page.
+  * Fixed broken link in WordPress options GUI for custom theme creation.
 * Changed
   * Field for `youtubeListValue` in options GUI is now a text area.
-  * All inputs on options page now span the full width of the page.
+  * All text inputs on options page now span the full width of the page.
 
 # 4.2.0 (Not yet released)
 * New Features
