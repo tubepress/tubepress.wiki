@@ -11,6 +11,7 @@
   * Prepending a video that is not already within the current page now maintains the requested `resultsPerPage` value.
   * Fixed issue that caused incorrect template selection when multiple themes used on a single page.
   * Fixed broken link in WordPress options GUI for custom theme creation.
+  * Fixed rel="nofollow" for pagination links for pages > 1
 * Changed
   * Field for `youtubeListValue` in options GUI is now a text area.
   * All text inputs on options page now span the full width of the page.
