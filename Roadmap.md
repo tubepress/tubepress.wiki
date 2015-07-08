@@ -15,6 +15,7 @@
 * Changed
   * Field for `youtubeListValue` in options GUI is now a text area.
   * All text inputs on options page now span the full width of the page.
+  * Added link to support.tubepress.com on WordPress plugins page.
 
 # 4.2.0 (Not yet released)
 * New Features
