@@ -1,6 +1,6 @@
 # 4.2.0 (Not yet released)
 * New Features
-  * Works with Vimeo API v3
+  * Utilizes version 3 of the Vimeo API
   * Added automatic upgrade capability for Pro users
   * Added Slovak translation
 * Bug Fixes
