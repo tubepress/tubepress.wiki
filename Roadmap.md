@@ -11,3 +11,9 @@
   * Improved compatibility with multi-domain websites (e.g. when [WPML](https://wpml.org/) is used)
 * Changed
   * Now compatible with WordPress 3.0 (previously required 3.6)
+
+# 5.0.0 (Not yet released)
+* New Features
+  * DailyMotion support
+* Changed
+  * Now requires PHP 5.3.29 or higher
