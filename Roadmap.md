@@ -1,4 +1,5 @@
 # 4.2.0 (Not yet released)
+* **Notice!** This will be the last version of TubePress that runs under PHP 5.2. The new minimum requirement will be PHP 5.3.29+.
 * New Features
   * Utilizes version 3 of the Vimeo API
   * Added automatic upgrade capability for Pro users
