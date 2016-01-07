@@ -2,7 +2,7 @@
 * New Features
   * Utilizes version 3 of the Vimeo API
   * Added automatic upgrade capability for Pro users
-  * Added Slovak translation
+  * Added Slovak and Dutch translations
 * Bug Fixes
   * Fixing pagination on pages with non-ASCII characters in the URL
   * Fixed bug that could break gallery sort order in some galleries
