@@ -2,7 +2,7 @@
 * **Notice!** This will be the last major version of TubePress that runs under PHP 5.2. The new minimum requirement will be PHP 5.3.29+. We will supply maintenance updates to the 4.2.x series until TubePress 5.0.0 is released.
 * New Features
   * Utilizes version 3 of the Vimeo API
-  * Added automatic upgrade capability for Pro users
+  * Added [automatic upgrade capability](http://support.tubepress.com/customer/en/portal/articles/2278860-enable-automatic-plugin-updates) for WordPress users
   * Added Slovak and Dutch translations
 * Bug Fixes
   * Fixing pagination on pages with non-ASCII characters in the URL
