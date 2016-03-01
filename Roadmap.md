@@ -3,9 +3,11 @@
 * New Features
   * Dailymotion support
 * Bug Fixes
+  * Fixed runtime display of videos longer than one hour in duration
   * Fixed issue that could prevent display of Vimeo videos with embedding restrictions enabled
 * Changed
   * Now requires PHP 5.3.29 or higher
+  * Minor internal performance enhancements
 
 # 5.0.1
 * Bug Fixes
