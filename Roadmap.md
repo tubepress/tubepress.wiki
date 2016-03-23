@@ -1,3 +1,3 @@
-# 5.0.3 (Not yet released)
+# 5.1.1 (Not yet released)
+* New Features
 * Bug Fixes
-  * Fixed issue that could break Vimeo sequential playback in HTTPS websites
