@@ -1,6 +1,6 @@
 # 5.1.2 (Not yet released)
 * Bug Fixes
-  * Fixed a fatal error when using Auto Post in some WordPress configurations
+  * Fixed a fatal error when using [Auto Post](http://support.tubepress.com/customer/portal/articles/2360408) in some WordPress configurations
   * Fixed issue that would incorrectly cap the total result count for certain YouTube feeds
   * Fixed several low-level errors for standalone PHP users
 * Changed
