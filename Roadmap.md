@@ -2,6 +2,7 @@
 * Bug Fixes
   * Fixed a fatal error when using Auto Post in some WordPress configurations
   * Fixed issue that would incorrectly cap the total result count for certain YouTube feeds
+  * Fixed several low-level errors for standalone PHP users
 * Changed
   * PHP fatal errors should now be visible from debug mode
   * Official support for PHP 7 and HHVM
