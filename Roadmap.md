@@ -7,3 +7,4 @@
   * PHP fatal errors should now be visible from debug mode
   * Official support for PHP 7 and HHVM
   * Upgrade Symfony components to version 2.8.6
+  * Upgrade jQuery to version 1.12.4
